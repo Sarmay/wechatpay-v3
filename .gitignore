@@ -1,0 +1,8 @@
+node_modules
+dist
+test
+.vscode
+yarn.lock
+test.ts
+test/*
+.DS_Store

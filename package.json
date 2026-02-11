@@ -1,0 +1,51 @@
+{
+  "name": "@sarmay/wechatpay-v3",
+  "version": "1.0.1",
+  "description": "Nodejs微信支付v3，适配Nestjs",
+  "keywords": [
+    "node",
+    "nest",
+    "wechat",
+    "微信",
+    "微信支付",
+    "微信提现"
+  ],
+  "homepage": "https://github.com/Sarmay/wechatpay-v3#readme",
+  "bugs": {
+    "url": "https://github.com/Sarmay/wechatpay-v3/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarmay/wechatpay-v3.git"
+  },
+  "license": "MIT",
+  "author": "klover",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rm -rf ./dist && tsc",
+    "release": "npm publish --access=public --registry=https://registry.npmjs.org/",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "local": "npm run build && npm pack"
+  },
+  "dependencies": {
+    "@fidm/x509": "1.2.1",
+    "superagent": "8.0.6"
+  },
+  "devDependencies": {
+    "@nestjs/common": "8.2.4",
+    "@types/node": "14.14.12",
+    "@types/superagent": "4.1.10",
+    "@typescript-eslint/eslint-plugin": "3.0.2",
+    "@typescript-eslint/parser": "3.0.2",
+    "eslint": "7.1.0",
+    "eslint-config-prettier": "6.10.0",
+    "eslint-plugin-import": "2.20.1",
+    "prettier": "1.19.1",
+    "ts-node": "9.1.1",
+    "typescript": "4.1.2"
+  }
+}
